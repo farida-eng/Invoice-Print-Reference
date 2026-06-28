@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_invoice_document_inherit_print_ref" inherit_id="account.report_invoice_document">
+        <xpath expr="//td[@name='account_invoice_line_name']/span[@t-field='line.name']" position="replace">
+            <t t-if="line.product_id">
+                <t t-if="o.print_product_mode == 'code_only'">
+                    <span t-if="line.product_id.default_code" dir="ltr" t-field="line.product_id.default_code"/>
+                    <span t-else="" t-field="line.name" t-options="{'widget': 'text'}"/>
+                </t>
+                <t t-else="">
+                    <span t-field="line.product_id.name"/>
+                    <span t-if="line.product_id.default_code" dir="ltr" t-out="' [' + line.product_id.default_code + ']'"/>
+                </t>
+            </t>
+            <t t-else="">
+                <span t-field="line.name" t-options="{'widget': 'text'}"/>
+            </t>
+        </xpath>
+    </template>
+</odoo>

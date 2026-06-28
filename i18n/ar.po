@@ -1,0 +1,55 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following module:
+# 	* invoice_print_reference
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-28 00:00+0000\n"
+"PO-Revision-Date: 2026-06-28 00:00+0000\n"
+"Last-Translator: ENG/Farida Abdelkhalek\n"
+"Language-Team: Arabic\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: invoice_print_reference
+#: model:ir.model,name:invoice_print_reference.model_account_move
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: invoice_print_reference
+#: model:ir.model.fields,name:invoice_print_reference.field_account_move__print_product_mode
+#: model:ir.model.fields,name:invoice_print_reference.field_invoice_print_reference_wizard__print_product_mode
+msgid "Print Product Mode"
+msgstr "طريقة طباعة المنتج"
+
+#. module: invoice_print_reference
+#: model:ir.model.fields,help:invoice_print_reference.field_account_move__print_product_mode
+msgid "Choose how products are printed on the invoice document."
+msgstr "اختر طريقة طباعة المنتجات في مستند الفاتورة."
+
+#. module: invoice_print_reference
+#: model:ir.model.fields.selection,name:invoice_print_reference.selection__account_move__print_product_mode__both
+#: model:ir.model.fields.selection,name:invoice_print_reference.selection__invoice_print_reference_wizard__print_product_mode__both
+msgid "Product Name & Reference"
+msgstr "اسم المنتج والرمز"
+
+#. module: invoice_print_reference
+#: model:ir.model.fields.selection,name:invoice_print_reference.selection__account_move__print_product_mode__code_only
+#: model:ir.model.fields.selection,name:invoice_print_reference.selection__invoice_print_reference_wizard__print_product_mode__code_only
+msgid "Reference Only"
+msgstr "الرمز فقط"
+
+#. module: invoice_print_reference
+#: model:ir.model,name:invoice_print_reference.model_invoice_print_reference_wizard
+msgid "Invoice Print Reference Wizard"
+msgstr "معالج خيارات طباعة الفاتورة"
+
+#. module: invoice_print_reference
+#: model:ir.model.fields,name:invoice_print_reference.field_invoice_print_reference_wizard__move_ids
+msgid "Invoices"
+msgstr "الفواتير"
